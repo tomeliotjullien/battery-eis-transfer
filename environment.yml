@@ -1,0 +1,30 @@
+name: battery-eis-transfer
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - notebook
+  - seaborn
+  - pyyaml
+  - tqdm
+  - pyarrow
+  - h5py
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly
+  - pytest
+  - black
+  - isort
+  - mypy
+  - optuna
+  - pip:
+      - types-PyYAML

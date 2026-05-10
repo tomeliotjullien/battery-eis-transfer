@@ -1,0 +1,8 @@
+{
+  "rmse_overall": 0.030430162316790542,
+  "mae_overall": 0.0220127665163276,
+  "rmse_per_curve_mean": 0.02699590904784602,
+  "rmse_per_curve_std": 0.014043349789371655,
+  "mae_per_curve_mean": 0.02201276651632759,
+  "mae_per_curve_std": 0.010085134866022005
+}

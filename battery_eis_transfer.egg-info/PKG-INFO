@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: battery-eis-transfer
+Version: 0.1.0
+Summary: Battery EIS transfer learning pipeline
+Author: Tom Jullien
+Requires-Python: >=3.8
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scikit-learn
+Requires-Dist: torch
+Requires-Dist: matplotlib
+Requires-Dist: joblib
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

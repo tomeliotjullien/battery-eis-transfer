@@ -1,0 +1,5 @@
+{
+  "best_val_loss": 0.007887611165642738,
+  "best_epoch": 249,
+  "checkpoint_dir": "/Users/Tomjullien/python-projects/ENERGY295/battery-eis-transfer/battery_eis_transfer/outputs/ev_soh_finetune/checkpoints"
+}

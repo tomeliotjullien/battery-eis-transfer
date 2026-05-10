@@ -1,0 +1,34 @@
+======================================================================
+EIS FEATURE SELECTION REPORT
+======================================================================
+
+Source data: /Users/Tomjullien/python-projects/ENERGY295/battery-eis-transfer/battery_eis_transfer/data/source_pretrain_clean.csv
+Total samples: 1479
+Total features: 38
+
+======================================================================
+CORRELATION-BASED SELECTION
+======================================================================
+Threshold: 0.95
+Selected features: 2
+Features removed: 36
+Variance explained: 33.5%
+Features: z_re_19, z_im_12
+
+======================================================================
+VARIANCE-BASED SELECTION
+======================================================================
+Threshold: 95%
+Selected features: 38
+Features removed: 0
+Variance explained: 100.0%
+Features: z_re_01, z_re_02, z_re_03, z_re_04, z_re_05, z_re_06, z_re_07, z_re_08, z_re_09, z_re_10, z_re_11, z_re_12, z_re_13, z_re_14, z_re_15, z_re_16, z_re_17, z_re_18, z_re_19, z_im_01, z_im_02, z_im_03, z_im_04, z_im_05, z_im_06, z_im_07, z_im_08, z_im_09, z_im_10, z_im_11, z_im_12, z_im_13, z_im_14, z_im_15, z_im_16, z_im_17, z_im_18, z_im_19
+
+======================================================================
+PCA-BASED SELECTION
+======================================================================
+Threshold: 95%
+Selected features: 10
+Features removed: 28
+Variance explained: 95.3%
+Features: z_re_15, z_re_16, z_re_17, z_re_18, z_re_19, z_im_15, z_im_16, z_im_17, z_im_18, z_im_19
