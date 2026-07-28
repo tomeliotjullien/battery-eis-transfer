@@ -617,18 +617,17 @@ def main():
         cycle = df_test.iloc[idx]["cycle_number"]
         color = stanford_cmap(norm(cycle)) if not np.isnan(cycle) else STANFORD_COLORS['cool_grey']
         ax.plot(voltage_values, reference_curves[idx], color=color, alpha=0.65, linewidth=1.8)
-    ax.set_xlabel("Voltage (V)", fontsize=18, fontweight='bold')
-    ax.set_ylabel("dQ/dV", fontsize=18, fontweight='bold')
-    ax.tick_params(axis='both', labelsize=14)
+    ax.set_xlabel("Voltage (V)", fontsize=24, fontweight='bold')
+    ax.set_ylabel("dQ/dV", fontsize=24, fontweight='bold')
+    ax.tick_params(axis='both', labelsize=18)
     ax.set_xlim([2.5, 4.18])
-    ax.set_title("Reference (Ground Truth)", fontsize=20, fontweight='bold')
+    ax.set_title("Reference (Ground Truth)", fontsize=28, fontweight='bold')
     ax.grid(True, alpha=0.25, color=STANFORD_COLORS['cool_grey'], linestyle='--')
     ax.set_facecolor('#FAFAFA')
     sm = plt.cm.ScalarMappable(cmap=stanford_cmap, norm=norm)
     sm.set_array([])
     cbar1 = plt.colorbar(sm, ax=ax, pad=0.02)
-    cbar1.ax.tick_params(labelsize=14)
-    cbar1.set_label('Cycle Number', fontsize=16)
+    cbar1.set_label('Cycle Number', fontsize=20, fontweight='bold')
     
     # Predicted curves
     ax = axes[1]
@@ -636,18 +635,17 @@ def main():
         cycle = df_test.iloc[idx]["cycle_number"]
         color = stanford_cmap(norm(cycle)) if not np.isnan(cycle) else STANFORD_COLORS['cool_grey']
         ax.plot(voltage_values, reconstructed_curves[idx], color=color, alpha=0.65, linewidth=1.8)
-    ax.set_xlabel("Voltage (V)", fontsize=18, fontweight='bold')
-    ax.set_ylabel("dQ/dV", fontsize=18, fontweight='bold')
-    ax.tick_params(axis='both', labelsize=14)
+    ax.set_xlabel("Voltage (V)", fontsize=24, fontweight='bold')
+    ax.set_ylabel("dQ/dV", fontsize=24, fontweight='bold')
+    ax.tick_params(axis='both', labelsize=18)
     ax.set_xlim([2.5, 4.18])
-    ax.set_title(f"Predicted ({NUM_PREDICTED_PCS} PCs)", fontsize=20, fontweight='bold')
+    ax.set_title(f"Predicted ({NUM_PREDICTED_PCS} PCs)", fontsize=28, fontweight='bold')
     ax.grid(True, alpha=0.25, color=STANFORD_COLORS['cool_grey'], linestyle='--')
     ax.set_facecolor('#FAFAFA')
     sm = plt.cm.ScalarMappable(cmap=stanford_cmap, norm=norm)
     sm.set_array([])
     cbar2 = plt.colorbar(sm, ax=ax, pad=0.02)
-    cbar2.ax.tick_params(labelsize=14)
-    cbar2.set_label('Cycle Number', fontsize=16)
+    cbar2.set_label('Cycle Number', fontsize=20, fontweight='bold')
     
     plt.tight_layout()
     comparison_path = output_dir / "superposed_curves_comparison.png"

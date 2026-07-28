@@ -508,12 +508,12 @@ def main():
     max_val = max(cap_at_lowest_v_true.max(), cap_at_lowest_v_pred.max())
     ax.plot([min_val, max_val], [min_val, max_val], color=STANFORD_COLORS['cardinal_red_dark'], 
             linestyle='--', linewidth=4, label='Perfect prediction')
-    ax.set_xlabel("True Capacity (Ah)", fontsize=20, fontweight='bold')
-    ax.set_ylabel("Predicted Capacity (Ah)", fontsize=20, fontweight='bold')
-    ax.tick_params(axis='both', labelsize=16)
-    ax.set_title("Parity Plot: End-of-Curve Capacity (Lowest Voltage)", fontsize=22, fontweight='bold')
+    ax.set_xlabel("True Capacity (Ah)", fontsize=24, fontweight='bold')
+    ax.set_ylabel("Predicted Capacity (Ah)", fontsize=24, fontweight='bold')
+    ax.tick_params(axis='both', labelsize=18)
+    ax.set_title("Parity Plot: End-of-Curve Capacity", fontsize=28, fontweight='bold')
     ax.grid(True, alpha=0.25, color=STANFORD_COLORS['cool_grey'], linestyle='--')
-    ax.legend(fontsize=16, framealpha=0.95)
+    ax.legend(fontsize=20, framealpha=0.95)
     ax.set_aspect('equal', adjustable='box')
     ax.set_facecolor('#FAFAFA')
     
@@ -724,16 +724,16 @@ def main():
         cycle = df_test.iloc[idx]["cycle_number"]
         color = stanford_cmap(norm(cycle)) if not np.isnan(cycle) else STANFORD_COLORS['cool_grey']
         ax.plot(reference_curves[idx], voltage_values, color=color, alpha=0.65, linewidth=1.8)
-    ax.set_xlabel("Capacity (Ah)", fontsize=18, fontweight='bold')
-    ax.set_ylabel("Voltage (V)", fontsize=18, fontweight='bold')
-    ax.set_title("Reference (Ground Truth)", fontsize=20, fontweight='bold')
+    ax.set_xlabel("Capacity (Ah)", fontsize=24, fontweight='bold')
+    ax.set_ylabel("Voltage (V)", fontsize=24, fontweight='bold')
+    ax.set_title("Reference (Ground Truth)", fontsize=28, fontweight='bold')
     ax.grid(True, alpha=0.25, color=STANFORD_COLORS['cool_grey'], linestyle='--')
     sm = plt.cm.ScalarMappable(cmap=stanford_cmap, norm=norm)
     sm.set_array([])
     cbar1 = plt.colorbar(sm, ax=ax, pad=0.02)
-    cbar1.set_label("Cycle Number", fontsize=16, fontweight='bold')
+    cbar1.set_label("Cycle Number", fontsize=20, fontweight='bold')
     ax.set_facecolor('#FAFAFA')
-    ax.tick_params(axis='both', labelsize=14)
+    ax.tick_params(axis='both', labelsize=18)
     
     # Predicted curves
     ax = axes[1]
@@ -741,16 +741,16 @@ def main():
         cycle = df_test.iloc[idx]["cycle_number"]
         color = stanford_cmap(norm(cycle)) if not np.isnan(cycle) else STANFORD_COLORS['cool_grey']
         ax.plot(reconstructed_curves[idx], voltage_values, color=color, alpha=0.65, linewidth=1.8)
-    ax.set_xlabel("Capacity (Ah)", fontsize=18, fontweight='bold')
-    ax.set_ylabel("Voltage (V)", fontsize=18, fontweight='bold')
-    ax.set_title(f"Predicted ({NUM_PREDICTED_PCS} PCs)", fontsize=20, fontweight='bold')
+    ax.set_xlabel("Capacity (Ah)", fontsize=24, fontweight='bold')
+    ax.set_ylabel("Voltage (V)", fontsize=24, fontweight='bold')
+    ax.set_title(f"Predicted ({NUM_PREDICTED_PCS} PCs)", fontsize=28, fontweight='bold')
     ax.grid(True, alpha=0.25, color=STANFORD_COLORS['cool_grey'], linestyle='--')
     sm = plt.cm.ScalarMappable(cmap=stanford_cmap, norm=norm)
     sm.set_array([])
     cbar2 = plt.colorbar(sm, ax=ax, pad=0.02)
-    cbar2.set_label("Cycle Number", fontsize=16, fontweight='bold')
+    cbar2.set_label("Cycle Number", fontsize=20, fontweight='bold')
     ax.set_facecolor('#FAFAFA')
-    ax.tick_params(axis='both', labelsize=14)
+    ax.tick_params(axis='both', labelsize=18)
     
     plt.tight_layout()
     comparison_path = output_dir / "superposed_curves_comparison.png"
